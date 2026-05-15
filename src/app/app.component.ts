@@ -3,8 +3,16 @@ import { Component } from '@angular/core';
 @Component({
   selector: 'app-root',
   templateUrl: './app.component.html',
-  styleUrl: './app.component.scss'
+  styleUrls: ['./app.component.scss']
 })
 export class AppComponent {
-  title = 'notas';
+  listaNotas: any[] = [];
+
+  registrarNota(nuevaNota: any) {
+    this.listaNotas.push(nuevaNota);
+  }
+
+  borrarNota(id: number) {
+    this.listaNotas = this.listaNotas.filter(n => n.id !== id);
+  }
 }

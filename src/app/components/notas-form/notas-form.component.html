@@ -1,0 +1,7 @@
+<div class="form-container">
+  <input #txtT type="text" placeholder="Título de la nota">
+  <textarea #txtC placeholder="Escribe el contenido..."></textarea>
+  <button (click)="enviar(txtT.value, txtC.value); txtT.value=''; txtC.value=''">
+    Guardar Nota
+  </button>
+</div>

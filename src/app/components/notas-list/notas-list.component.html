@@ -1,0 +1,13 @@
+<div class="list-container">
+  <p *ngIf="notas.length === 0" class="no-notes">No hay notas guardadas.</p>
+
+  <div *ngFor="let n of notas" class="nota-card">
+    <div class="nota-content">
+      <h3>{{ n.titulo }}</h3>
+      <p>{{ n.contenido }}</p>
+    </div>
+    <button (click)="eliminarEvent.emit(n.id)" class="btn-delete">
+      Eliminar
+    </button>
+  </div>
+</div>
